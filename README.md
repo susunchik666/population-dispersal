@@ -36,7 +36,3 @@ python run.py
 ```
 
 After the full run, `python validate.py` checks a subset of numerical invariants. All numerical outputs and figures are generated locally; no external dataset is required. See [code/README.md](code/README.md) for the full file guide and environment details.
-
-## AI assistance
-
-As disclosed in the paper, ChatGPT assisted with code integration, numerical checks, figures and manuscript preparation.
