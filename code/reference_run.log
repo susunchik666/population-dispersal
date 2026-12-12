@@ -1,0 +1,124 @@
+Running task1
+Critical point: s=0.2372942410, n=0.7855774930
+Sphere intersections as (n(0), s, n(0) - n(pi), residual):
+(np.float64(0.7755779030484338), np.float64(0.23720368665559066), np.float64(-0.020129903393563353), np.float64(-6.852157730108388e-17))
+(np.float64(0.7926301825780729), np.float64(0.2302048426034222), np.float64(-5.10702591327572e-15), np.float64(-7.820534872696658e-17))
+(np.float64(0.7784874891282321), np.float64(0.24434632191151429), np.float64(0.0), np.float64(0.0))
+(np.float64(0.7955771036481483), np.float64(0.23720599372299372), np.float64(0.019871828517315504), np.float64(-2.239961688355052e-16))
+homogeneous: s=0.195, n(0)=0.8266910450, n(pi)=0.8266910450
+west: s=0.195, n(0)=1.0331786799, n(pi)=0.6013791607
+east: s=0.195, n(0)=0.6013791607, n(pi)=1.0331786799
+Running task2
+plus west {'s_bar': np.float64(0.195), 'epsilon': np.float64(0.0), 'a': np.float64(1.0331786799248601), 'n_pi': np.float64(0.6013791607154423), 'A': np.float64(0.43179951920941784), 'boundary_residual': np.float64(5.594483210025203e-16), 'balance_residual': np.float64(2.5202062658991053e-14), 'mean_release': np.float64(0.19500000000000003), 'min_release': np.float64(0.195), 'mean_density': np.float64(0.8122926176727608), 'min_density': np.float64(0.6013791607154423), 'stage': 'disable', 'step': 120, 'delta_a': np.float64(0.000586698581012346)} distances {'homogeneous': 0.22531188429758775, 'east': 0.43179951921003334, 'west': 3.6637359812630166e-15}
+fold plus 0.7060951023476288 0.20650298347167684
+minus east {'s_bar': np.float64(0.195), 'epsilon': np.float64(0.0), 'a': np.float64(0.6013791607148277), 'n_pi': np.float64(1.0331786799251963), 'A': np.float64(-0.43179951921036863), 'boundary_residual': np.float64(1.3183898417423734e-16), 'balance_residual': np.float64(4.6157522248790883e-14), 'mean_release': np.float64(0.19500000000000003), 'min_release': np.float64(0.195), 'mean_density': np.float64(0.8122926176726687), 'min_density': np.float64(0.6013791607148277), 'stage': 'disable', 'step': 120, 'delta_a': np.float64(0.0007116724081215331)} distances {'homogeneous': 0.22531188429820148, 'east': 8.881784197001252e-16, 'west': 0.43179951921002957}
+fold minus 0.920650354757124 0.20650298347161683
+reflection error 3.699052175676343e-11
+Running extension
+{'s_bar': 0.195, 'epsilon': 0, 'method': 'Newton', 'starts': 15, 'successful_starts': 15, 'distinct_roots': 3, 'calls': 70, 'max_residual': np.float64(1.2352688316674687e-12), 'roots': '0.6013791607;0.8266910450;1.0331786799'}
+{'s_bar': 0.195, 'epsilon': 0, 'method': 'Deflated Newton', 'starts': 15, 'successful_starts': 3, 'distinct_roots': 3, 'calls': 346, 'max_residual': np.float64(3.3982016576454857e-12), 'roots': '0.6013791607;0.8266910450;1.0331786799'}
+{'s_bar': 0.225, 'epsilon': 0, 'method': 'Newton', 'starts': 15, 'successful_starts': 15, 'distinct_roots': 3, 'calls': 84, 'max_residual': np.float64(5.890940513175735e-12), 'roots': '0.6774689762;0.7977630331;0.9116226467'}
+{'s_bar': 0.225, 'epsilon': 0, 'method': 'Deflated Newton', 'starts': 15, 'successful_starts': 3, 'distinct_roots': 3, 'calls': 235, 'max_residual': np.float64(1.6831199332205772e-12), 'roots': '0.6774689762;0.7977630331;0.9116226466'}
+{'s_bar': 0.195, 'epsilon': 0.003, 'method': 'Newton', 'starts': 15, 'successful_starts': 15, 'distinct_roots': 3, 'calls': 78, 'max_residual': np.float64(1.3173444540076629e-11), 'roots': '0.6382829630;0.7678932587;1.0531693502'}
+{'s_bar': 0.195, 'epsilon': 0.003, 'method': 'Deflated Newton', 'starts': 15, 'successful_starts': 3, 'distinct_roots': 3, 'calls': 359, 'max_residual': np.float64(3.202134737922968e-13), 'roots': '0.6382829630;0.7678932585;1.0531693502'}
+{'s_bar': 0.225, 'epsilon': 0.003, 'method': 'Newton', 'starts': 15, 'successful_starts': 6, 'distinct_roots': 1, 'calls': 332, 'max_residual': np.float64(4.198030811863873e-16), 'roots': '0.9566736979'}
+{'s_bar': 0.225, 'epsilon': 0.003, 'method': 'Deflated Newton', 'starts': 15, 'successful_starts': 1, 'distinct_roots': 1, 'calls': 444, 'max_residual': np.float64(4.198030811863873e-16), 'roots': '0.9566736979'}
+{'s_bar': 0.251, 'epsilon': 0.003, 'method': 'Newton', 'starts': 15, 'successful_starts': 15, 'distinct_roots': 1, 'calls': 98, 'max_residual': np.float64(2.5673907444456745e-16), 'roots': '0.8601534856'}
+{'s_bar': 0.251, 'epsilon': 0.003, 'method': 'Deflated Newton', 'starts': 15, 'successful_starts': 1, 'distinct_roots': 1, 'calls': 481, 'max_residual': np.float64(2.5673907444456745e-16), 'roots': '0.8601534856'}
+Running task3
+Critical point [2.18191995e+00 0.00000000e+00 4.63629127e-16 1.27724429e-01]
+Branch point [2.18191995e+00 0.00000000e+00 4.63629127e-16 1.27724429e-01] cuts [[ 2.18566608e+00  4.81606641e-14  4.48789199e-16  1.26797248e-01]
+ [ 2.17816172e+00  2.23635295e-14  4.15855348e-16  1.28651121e-01]
+ [ 2.18197072e+00  9.98745564e-03 -6.38269264e-06  1.27674619e-01]
+ [ 2.18197072e+00 -9.98745564e-03 -6.38269264e-06  1.27674619e-01]]
+strip 2 [1.2827814 1.2827814] 1.1945472860874773e-08 5.751080970804105e-15
+strip 3 [1.2827814 1.2827814] 1.7765741100461696e-09 2.991485143742445e-14
+strip 4 [1.2827814 1.2827814] 2.2764025386923237e-10 5.670896560702274e-13
+Iterative check 1 2.9254376698872875e-12
+north 2 [0.664967   1.70140073] 0.001205760241545728 6.341633796402889e-15
+north 3 [0.66586926 1.70103009] 7.918557863209608e-05 9.20516951611773e-14
+north 4 [0.6658868 1.7010255] 3.1278678538082527e-06 1.1871237587123925e-13
+Iterative check 1 3.5047242885610785e-11
+south 2 [1.70140073 0.664967  ] 0.0012057602739423134 9.285457081545566e-16
+south 3 [1.70103009 0.66586926] 7.918554623650986e-05 5.6364682633143387e-14
+south 4 [1.7010255 0.6658868] 3.127907792485618e-06 2.2540050954574946e-13
+Iterative check 1 3.55487861369852e-11
+Running task4
+north 1 8.984659682909069e-10 [np.float64(0.093), np.float64(0.0), np.float64(-0.20980698165415035), 10, np.float64(2.0016221885502974e-12), np.float64(1.9975972915739493e-12)]
+north 2 9.13440434402446e-10 [np.float64(0.093), np.float64(0.0), np.float64(-0.2098069816394335), 10, np.float64(3.6172930373725205e-13), np.float64(3.6147962556321587e-13)]
+south 1 8.984764043873383e-10 [np.float64(0.093), np.float64(0.0), np.float64(0.20980698165413528), 10, np.float64(2.0010256966192255e-12), np.float64(1.997455044248919e-12)]
+south 2 9.13422892878657e-10 [np.float64(0.093), np.float64(0.0), np.float64(0.20980698163944764), 10, np.float64(3.680768183432437e-13), np.float64(3.687180608104583e-13)]
+Running task5
+Critical point [2.18202184e+00 0.00000000e+00 2.34271155e-04 1.27699223e-01]
+Branch point [2.18202184e+00 0.00000000e+00 2.34271155e-04 1.27699223e-01] cuts [[ 2.18576765e+00 -9.51277284e-14  2.34103427e-04  1.26772029e-01]
+ [ 2.17826394e+00 -4.55304885e-14  2.34437692e-04  1.28625928e-01]
+ [ 2.18207271e+00  9.98743236e-03  2.27876028e-04  1.27649367e-01]
+ [ 2.18207271e+00 -9.98743236e-03  2.27876028e-04  1.27649367e-01]]
+Control [2.18202184e+00 0.00000000e+00 2.34271155e-04 1.27699223e-01] 1.1169348432260584e-11
+plus [ 2.22165914e+00  8.56526923e-02 -5.33608826e-04  1.14707280e-01] [ 1.56819002e-15  1.48362225e-15 -2.42081279e-14 -8.82501023e-13] [ 0.01246611 -0.00471248] 1.4274040283090983e-11
+3 [ 2.22166165e+00  8.56482985e-02 -5.33403560e-04 -1.16689265e-05
+  1.14706939e-01]
+4 [ 2.22166165e+00  8.56482969e-02 -5.33403683e-04 -1.16698779e-05
+  1.69746426e-07  1.14706939e-01]
+minus [ 2.22165914e+00 -8.56526923e-02 -5.33608826e-04  1.14707280e-01] [ 1.31838984e-15 -6.96491476e-16 -2.84030315e-14 -8.68671062e-13] [ 0.01246611 -0.00471248] 1.4272479031962604e-11
+3 [ 2.22166165e+00 -8.56482985e-02 -5.33403560e-04  1.16689265e-05
+  1.14706939e-01]
+4 [ 2.22166165e+00 -8.56482969e-02 -5.33403683e-04  1.16698779e-05
+  1.69746426e-07  1.14706939e-01]
+Running modal_checks
+Odd eigenvalues at start, junction and endpoint: [np.float64(0.02768050069360262), np.float64(6.837080516948972e-14), np.float64(-0.03455639186088088)]
+branches strip 66 5.862048624294403e-10
+branches north 26 1.750506101877436e-08
+branches south 26 1.750506101877436e-08
+control strip 66 1.750506101877436e-08
+control north 26 1.807093466185683e-08
+control south 26 1.807093466185683e-08
+plus connected 59 1.807093466185683e-08
+plus detached 52 6.143134977099063e-08
+minus connected 59 6.143134977099063e-08
+minus detached 52 6.147098950692875e-08
+Running validate
+['west', np.float64(2.724043213220284e-12), np.float64(5.336731057070665e-12)]
+['east', np.float64(5.8475446707006995e-12), np.float64(3.0448976673369543e-12)]
+Fold derivatives 0.22564725748260306 1.193213218085576
+Fold derivatives -0.20627149247931936 -1.3052956910765412
+branches 0.12772442930415803 [ 2.23097877 -0.20984124 -0.0033527   0.093     ]
+control 0.12769922342718276 [ 2.23104335 -0.20972604 -0.00312123  0.093     ]
+All checks passed.
+Running figures
+Running print_figures
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+Running talk_figures
