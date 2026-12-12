@@ -1,6 +1,6 @@
 # Population dispersal with external inflow and selection of stationary branches
 
-HSE University · Faculty of Computer Science · 2026
+2026
 
 This project investigates stationary solutions of a reaction–diffusion equation with cubic growth, external inflow and reflecting boundaries. We use shooting, numerical continuation and a generalised Kantorovich reduction to study symmetry breaking on a strip and a rectangle, and examine how temporary redistribution selects stationary branches.
 
