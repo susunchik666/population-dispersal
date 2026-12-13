@@ -1,37 +1,11 @@
-# Population dispersal with external inflow and selection of stationary branches
+# References
 
+The numbering follows the bibliography in [paper.pdf](../paper.pdf).
 
-This project investigates stationary solutions of a reaction–diffusion equation with cubic growth, external inflow and reflecting boundaries. We use shooting, numerical continuation and a generalised Kantorovich reduction to study symmetry breaking on a strip and a rectangle, and examine how temporary redistribution selects stationary branches.
-
-## Materials
-
-- [Research paper (PDF)](paper.pdf)
-- [Defence presentation (PowerPoint)](presentation.pptx)
-- [Source code and reproduction guide](code/README.md)
-- [Reference execution log](code/reference_run.log)
-- [References and reading links](references/README.md)
-
-## Main findings
-
-| Result | Mean release rate |
-|---|---:|
-| Strip pitchfork | 0.23729424 |
-| Rectangle pitchfork | 0.12772443 |
-| Rectangle fold under odd forcing (M = 2) | 0.11470728 |
-| Rectangle pitchfork under even forcing | 0.12769922 |
-
-The continuation paths describe stationary equilibria, not physical-time dynamics or guaranteed temporal stability. See the paper for the assumptions, numerical checks and limitations.
-
-## Reproduction
-
-Use Linux or WSL, Python and `g++` on PATH. From the repository root:
-
-```bash
-cd code
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python run.py
-```
-
-After the full run, `python validate.py` checks a subset of numerical invariants. All numerical outputs and figures are generated locally; no external dataset is required. See [code/README.md](code/README.md) for the full file guide and environment details.
+1. HSE University. *Population Dispersal with External Inflow*. Laboratory brief and assessment criteria, pp. 1–3. Course material.
+2. E. L. Allgower and K. Georg. [Introduction to Numerical Continuation Methods](https://doi.org/10.1137/1.9780898719154). SIAM, 2003.
+3. U. M. Ascher, R. M. M. Mattheij and R. D. Russell. [Numerical Solution of Boundary Value Problems for Ordinary Differential Equations](https://doi.org/10.1137/1.9781611971231). SIAM, 1995.
+4. SciPy developers. [DOP853 integration](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html), [Brent’s method](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.brentq.html) and [boundary-value collocation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_bvp.html).
+5. K. I. Dickson, C. T. Kelley, I. C. F. Ipsen and I. G. Kevrekidis. [Condition estimates for pseudo-arclength continuation](https://doi.org/10.1137/060654384). SIAM Journal on Numerical Analysis, 45 (2007), 263–276. [Preprint](https://arxiv.org/abs/math/0603716).
+6. A. A. Gusev et al. [Algorithms for Solving the Parametric Self-Adjoint 2D Elliptic Boundary-Value Problem Using High-Accuracy Finite Element Method](https://doi.org/10.22363/2312-9735-2017-25-1-36-55). 25 (2017), 36–55.
+7. H. F. Walker and P. Ni. [Anderson acceleration for fixed-point iterations](https://doi.org/10.1137/10078356X). SIAM Journal on Numerical Analysis, 49 (2011), 1715–1735.
